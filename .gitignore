@@ -1,8 +1,7 @@
 venv/
-
-cat << 'EOF' > .gitignore
-venv/
-taller-django/
-db.sqlite3
+env/
 __pycache__/
-*.pyc
+*.py[cod]
+*.sqlite3
+.env
+staticfiles/
