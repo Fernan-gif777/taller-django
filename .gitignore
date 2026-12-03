@@ -1,0 +1,8 @@
+venv/
+
+cat << 'EOF' > .gitignore
+venv/
+taller-django/
+db.sqlite3
+__pycache__/
+*.pyc
