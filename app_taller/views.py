@@ -124,6 +124,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--muted);f
       <p class="lead">Estudiante de Tecnologías de la Información en la ULEAM. Esta página presenta mi despliegue web realizado con Django, publicado en PythonAnywhere y Render como parte del taller.</p>
       <div class="actions">
         <a class="btn btn-primary" href="/admin/">Entrar al panel admin ↗</a>
+        <a class="btn btn-primary" href="/tareas/">Gestor de tareas</a>
         <a class="btn btn-secondary" href="https://github.com/Fernan-gif777/taller-django" target="_blank" rel="noopener noreferrer">Ver repositorio ↗</a>
       </div>
     </div>
